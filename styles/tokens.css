@@ -1,0 +1,69 @@
+/* ============================================================
+   MatchSpace Design Tokens
+   ============================================================ */
+:root {
+  /* ---- Palette ---- */
+  --ink:           #0E1220;
+  --ink-light:     #1A2038;
+  --surface:       #161B2E;
+  --surface-hover: #1E2440;
+  --coral:         #FF6B4A;
+  --coral-dim:     rgba(255, 107, 74, 0.15);
+  --coral-glow:    rgba(255, 107, 74, 0.35);
+  --teal:          #3ED9C4;
+  --teal-dim:      rgba(62, 217, 196, 0.15);
+  --teal-glow:     rgba(62, 217, 196, 0.35);
+  --gold:          #F2C14E;
+  --gold-dim:      rgba(242, 193, 78, 0.15);
+  --paper:         #F5F3EE;
+  --white:         #FFFFFF;
+  --gray-100:      #F0F1F5;
+  --gray-200:      #D1D5E0;
+  --gray-300:      #9BA3B5;
+  --gray-400:      #6B7490;
+  --gray-500:      #4A5270;
+  --border:        rgba(255, 255, 255, 0.06);
+  --border-light:  rgba(255, 255, 255, 0.12);
+
+  /* ---- Shadows ---- */
+  --shadow-card:       0 4px 24px rgba(0, 0, 0, 0.25);
+  --shadow-glow-coral: 0 0 32px rgba(255, 107, 74, 0.2);
+  --shadow-glow-teal:  0 0 32px rgba(62, 217, 196, 0.2);
+
+  /* ---- Easing ---- */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* ---- Keyframes ---- */
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(-8px); }
+}
+
+@keyframes pulse-glow {
+  0%, 100% { opacity: 0.4; }
+  50%      { opacity: 1; }
+}
+
+@keyframes dash-flow {
+  to { stroke-dashoffset: -20; }
+}
+
+@keyframes fade-in-up {
+  from { opacity: 0; transform: translateY(24px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes scale-in {
+  from { opacity: 0; transform: scale(0.92); }
+  to   { opacity: 1; transform: scale(1); }
+}
+
+@keyframes shimmer {
+  0%   { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+@keyframes spin-slow {
+  to { transform: rotate(360deg); }
+}
